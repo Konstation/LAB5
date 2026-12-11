@@ -1,0 +1,6 @@
+/home/constantine/Documents/LAB5/build/CMakeFiles/impl1.dir
+/home/constantine/Documents/LAB5/build/CMakeFiles/impl2.dir
+/home/constantine/Documents/LAB5/build/CMakeFiles/program1.dir
+/home/constantine/Documents/LAB5/build/CMakeFiles/program2.dir
+/home/constantine/Documents/LAB5/build/CMakeFiles/edit_cache.dir
+/home/constantine/Documents/LAB5/build/CMakeFiles/rebuild_cache.dir

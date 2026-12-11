@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/program2.dir/link.d CMakeFiles/program2.dir/src/program2/main.c.o -o program2  -Wl,-rpath,"\$ORIGIN" -ldl -lm

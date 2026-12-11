@@ -1,0 +1,1 @@
+/usr/bin/cc -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/program1.dir/link.d CMakeFiles/program1.dir/src/program1/main.c.o -o program1  -Wl,-rpath,"\$ORIGIN" libimpl1.so -lm

@@ -1,0 +1,1 @@
+/usr/bin/cc -fPIC -O3 -DNDEBUG -shared -Wl,--dependency-file=CMakeFiles/impl1.dir/link.d -Wl,-soname,libimpl1.so -o libimpl1.so CMakeFiles/impl1.dir/src/lib1/main.c.o  -Wl,-rpath,"\$ORIGIN" -lm
